@@ -25,7 +25,7 @@ Go back to the main PythonAnywhere dashboard by clicking on the python icon at t
 * Choose 'python 3.5' (this is the tested version for PeARS Pod).
 * Click 'next' on 'manual configuation'.
 
-Once you are on the configuration page, click on the link for your 'WSGI configuration file'. Delete everything in the file and copy paste the following, making sure to replace *your-username* with your actual username (for instance, *salsadancing*:
+Once you are on the configuration page, click on the link for your 'WSGI configuration file'. Delete everything in the file and copy paste the following, making sure to replace *your-username* with your actual username (for instance, *salsadancing*):
     
     # This file contains the WSGI configuration required to serve up your
     # web application at http://<your-username>.pythonanywhere.com/
