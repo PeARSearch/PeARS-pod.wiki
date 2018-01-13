@@ -10,9 +10,9 @@ Once you're logged into your PythonAnywhere account, open a bash console from yo
 
 In the console, execute the following three commands, making sure to type 'Enter' at the end each one:
 
-    `git clone https://github.com/PeARSearch/PeARS-pod.git`
-    `cd PeARS-Pod/app/static/spaces/`
-    `unzip english.dm.zip`
+    git clone https://github.com/PeARSearch/PeARS-pod.git
+    cd PeARS-Pod/app/static/spaces/
+    unzip english.dm.zip
 
 So now, the PeARS pod code is safely stored on your account.
 
