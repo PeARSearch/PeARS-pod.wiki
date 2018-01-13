@@ -74,6 +74,6 @@ Now, head back to your files, using the 'files' link at the top of the page agai
     app.config["SQLALCHEMY_POOL_RECYCLE"] = 299
     app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 
-Change each instance of 'your-username' to your actual username, and 'your-password' to the MySQL password you have just chosen. Your app is now linked to your database
+Change each instance of 'your-username' to your actual username, and 'your-password' to the MySQL password you have just chosen. Save and reload. Your app is now linked to your database
 
 ## Step 6: indexing some pages
